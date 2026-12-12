@@ -1,109 +1,64 @@
-                                      
-<h1 align="center">Hey there 👋</h1>
- <h3 align="center">A passionate developer from India</h3>
 <div align="center">
-<img height="150" src="https://camo.githubusercontent.com/62da68eb62b1e5f175f7d1f0191dd89a653d7908feb22d37d4a0ab07365d6791/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4d3967624264396e6244724f5475314d71782f67697068792e676966"  />
+  <img src="./profile-banner.svg" width="100%" alt="Akshay Mathur — Full-Stack Developer | Backend Engineering | Independent Product Builder" />
+
+  [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=vercel&logoColor=white)](https://akshaymathur20.netlify.app/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshaymathur20/)
+  [![LeetCode](https://img.shields.io/badge/LeetCode-0f172a?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/akshaymathur20/)
+  [![Email](https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=white)](mailto:akshaymathur242@gmail.com)
+
+  **Open to software engineering roles & freelance collaborations · India**
 </div>
-<a href="https://linkedin.com/in/akshay-mathur-a77722209" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akshay-mathur-a77722209" height="30" width="40" /></a>
-<a href="https://twitter.com/@akshaym44490427" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@akshaym44490427" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/akshaymathur20" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="akshaymathur20" height="30" width="40" /></a>
 
+## 01 / About me
 
+I'm a full-stack developer and Computer Science graduate from VIT Bhopal (2024). I build web applications with a focus on reliable backend systems, thoughtful user experiences and maintainable code.
 
-</div>
+I enjoy taking ideas from architecture and implementation through testing and deployment. Currently, I'm building independent software products while strengthening my backend engineering and problem-solving skills.
 
-###
-###
-<h3 align="left">👩‍💻 About Me</h3>
+| Problem solving | Product development | Education |
+| :--- | :--- | :--- |
+| 600+ DSA problems solved | Full-stack apps & freelance work | B.Tech, CSE · VIT Bhopal |
 
-###
+## 02 / Selected work
 
-<p align="left">
-  My name is Akshay Mathur. I have recently completed my B.Tech in CSE from Vellore Institute of Technology, Bhopal.<br>
-  - 📚 I am a passionate developer with hands-on experience in Web Development, specializing as a MERN Developer.<br>
+<!-- Add verified repository and live demo links beside each project title when ready. -->
 
-  - 🤔 I’m looking for opportunities in internships or full-time roles as a developer and am open to working on open-source and real-life projects.<br>
-  - 💬 Feel free to ask me about Development, DSA, and Java.<br>
-</p>
+| Project | What I built |
+| :--- | :--- |
+| **AarohOS** · In development | A mission-based productivity platform with daily planning, focus sessions, progress analytics and personalized insights. **Stack:** React, TypeScript, Node.js, MongoDB. |
+| **ExerciseForMe** | A fitness platform with exercise discovery, personalized favorites, authentication and an AI coach. **Stack:** React, Express, MongoDB. |
+| **Developer Portfolio** | A modern personal website showcasing my projects, technical skills and professional work, with responsive layouts and motion-driven interactions. **Stack:** Next.js, React, Tailwind CSS, Motion. |
+| **Drone Services Website** · Client work | A responsive business website delivered for a client with custom UI and motion design. **Stack:** React, Tailwind CSS, Framer Motion. |
 
-###
+[Explore my repositories](https://github.com/Akshaymathur20?tab=repositories)
 
-###
+## 03 / Engineering toolkit
 
-<h3 align="left">💡 Problem Solver</h3>
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Java · TypeScript · JavaScript · SQL · C++ |
+| Frontend | React · Next.js · Tailwind CSS · Motion |
+| Backend | Node.js · Express · REST APIs · Session-based authentication · JWT |
+| Databases | MongoDB · PostgreSQL · MySQL · Prisma |
+| Development | Git · GitHub · Postman · Docker (basics) · Vercel · Netlify |
 
-<p align="left"> 
-🔹 Solved 500+ problems on LeetCode and other competitive platforms.<br>  
-🔹 Focused on optimizing solutions and improving time and space complexity.<br>  
-🔹 Strong understanding of Data Structures and Algorithms with experience solving real-world coding challenges.<br><br>
-🏆 <b>Achievements:</b>  
-- Selected for Round 2 in TCS CodeVita 2023.<br>
-- Regular participant in coding contests, focusing on problem-solving and optimization.
-</p>
+## 04 / How I approach engineering
 
-###
+- **Backend:** API design, data modeling, authorization, validation and database transactions.
+- **Frontend:** Responsive interfaces, reusable components and thoughtful interactions.
+- **Quality:** Testing business rules, ownership boundaries and edge cases before release.
+- **Problem solving:** 600+ DSA problems across coding platforms; Java is my primary language for algorithms.
 
-<h3 align="left">🛠 Languages and Tools</h3>
+## 05 / Let's build something useful
 
-<p align="left"> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://angular.io" target="_blank" rel="noreferrer">
-    <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-</p>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akshaymathur20&label=Profile%20views&color=0e75b6&style=flat" alt="akshaymathur20" /> </p>
+**For engineering teams:** I'm open to entry-level software engineering, backend and full-stack roles.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=akshaymathur20&show_icons=true&locale=en&layout=compact" alt="akshaymathur20" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akshaymathur20&" alt="akshaymathur20" /></p>
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akshaymathur20" alt="akshaymathur20" /></a> </p> -->
+**For clients:** I can help build responsive business websites, dashboards, MVPs, custom web applications and API integrations.
+
+[View my portfolio](https://akshaymathur20.netlify.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/akshaymathur20/) · [Email me](mailto:akshaymathur242@gmail.com)
 
 ---
 
-<p>Connect with me through email: <a href="mailto:akshaymathur242@gmail.com">akshaymathur242@gmail.com</a></p>
-
-<p> Other than technical, I follow social media handling, photo editing, cricket, photography, and history</p>
-
----
-
-⚡ **Fun Fact**: Life is unpredictable!
+<div align="center">
+  <sub>Build with purpose. Engineer with care. Keep improving.</sub>
+</div>
